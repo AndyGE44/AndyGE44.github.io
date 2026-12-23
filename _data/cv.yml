@@ -1,0 +1,204 @@
+cv:
+  name: Tiancheng (Andy) Ge
+  headline: Undergraduate Researcher · Systems & AI Agents
+  email: tg2985@columbia.edu
+  location: New York, NY
+
+  social_networks:
+    - network: GitHub
+      username: AndyGE44
+    - network: LinkedIn
+      username: tiancheng-ge-168690290
+
+  sections:
+    Education:
+      - institution: Columbia University
+        location: New York, NY
+        url: https://www.cs.columbia.edu/
+        area: Computer Science
+        degree: B.A.
+        studyType: B.A.
+        start_date: 2023-09
+        end_date: 2027-05
+        score: "4.02 / 4.33"
+        highlights:
+          - "GPA: 4.02 / 4.33"
+          - "Distinguished Academic Performance Scholarship | Bancroft Research Scholar | Dean's List & GS Honor Society"
+
+      - institution: City University of Hong Kong
+        location: Hong Kong
+        url: https://www.cityu.edu.hk/
+        area: Computational Finance (Dual Degree with Columbia)
+        degree: B.Sc.
+        studyType: B.Sc.
+        start_date: 2023-09
+        end_date: 2027-05
+        score: "4.05 / 4.30"
+        highlights:
+          - "GPA: 4.05 / 4.30"
+          - "Full Tuition Scholarship | Dean's List"
+
+    Interests:
+      - name: Reliable Runtime Collaboration
+        label: Reliable Runtime Collaboration
+        details: "Environment isolation, branchable containers, shared-state synchronization, and semantic merging."
+        keywords: "Environment isolation, branchable containers, shared-state synchronization, semantic merging"
+      - name: Scalable Training Infrastructure
+        label: Scalable Training Infrastructure
+        details: "Compute- and storage-efficient stateful execution infrastructure for large agent teams."
+        keywords: "Compute- and storage-efficient stateful execution infrastructure for large agent teams"
+      - name: Multi-Agent Training Algorithms
+        label: Multi-Agent Training Algorithms
+        details: "Co-designing sandbox capabilities and RL algorithms for credit assignment and rollout diversity."
+        keywords: "Co-designing sandbox capabilities and RL algorithms for credit assignment and rollout diversity"
+
+    Publications:
+      - title: "Probe-and-Resume: When and How to Evaluate Agent Execution"
+        authors:
+          - "Jiakai Xu∗"
+          - "Tiancheng Ge∗"
+          - Tujie Guan
+          - Yusheng Li
+          - Rohan Timmaraju
+          - Eugene Wu
+          - Kostis Kaffes
+        journal: "ICLR 2027 (Accepted)"
+        publisher: "ICLR 2027 (Accepted)"
+        date: 2027-01
+        releaseDate: 2027-01
+        url: https://openreview.net/forum?id=aRgTmYN5Pe
+        summary: "Uses environment branching for isolated verification in two-agent systems, raising Terminal-Bench 2.1 success rate from 63.4% to 72.4%."
+
+      - title: "Be CARE-ful with Text-to-SQL Benchmarks"
+        authors:
+          - "Haonan Wang∗"
+          - "Jiaxiang Liu∗"
+          - Elaine Ang
+          - Tiancheng Ge
+          - Wanting You
+          - Austin Senna Wijaya
+          - Reya Vir
+          - Tianle Zhou
+          - Mihir Agarwal
+          - Yusen Zhang
+          - Eugene Wu
+        journal: "NeurIPS 2026 (Evaluations & Datasets Track)"
+        publisher: "NeurIPS 2026 (Evaluations & Datasets Track)"
+        date: 2026-12
+        releaseDate: 2026-12
+        url: https://openreview.net/forum?id=EF3uDjMiF1
+        summary: "Introduces a 1,058-task PostgreSQL benchmark evaluating database agent failures across Concurrency Control, Access Control & Safety Policies, Rules & Integrity, and Efficiency."
+
+      - title: "Evaluating a Terminal Task Is Itself a Terminal Task: What LLM Graders Need to Judge Agent Work"
+        authors:
+          - "Tiancheng Ge∗"
+          - "Jiakai Xu∗"
+          - Zhou Yu
+          - Eugene Wu
+          - Kostis Kaffes
+        journal: "Agent Evaluation Science Workshop 2026"
+        publisher: "Agent Evaluation Science Workshop 2026"
+        date: 2026-11
+        releaseDate: 2026-11
+        url: https://openreview.net/forum?id=uyYPC9PO63
+        summary: "Shows that trajectory-only LLM judges achieve poor accuracy on terminal tasks; granting execution access via forked environment branches raises final-state judgment accuracy from 36% to 74%."
+
+      - title: "Waypoint: Branchable Container Infrastructure"
+        authors:
+          - Jiakai Xu
+          - Tiancheng Ge
+          - Rohan Timmaraju
+          - Georgios Liargkovas
+          - Eugene Wu
+          - Kostis Kaffes
+        journal: "Open-Source Project"
+        publisher: "Open-Source Project"
+        date: 2026-06
+        releaseDate: 2026-06
+        url: https://github.com/Alex-XJK/waypoint
+        summary: "Sandbox built on CRIU and OverlayFS that forks live environments—including filesystems, processes, memory, and terminal sessions—to support isolated parallel execution."
+
+    Experience:
+      - company: DAP Lab, Columbia University
+        position: Undergraduate Researcher
+        location: New York, NY
+        start_date: 2026-02
+        end_date: present
+        summary: "Advised by Prof. Kostis Kaffes, Prof. Eugene Wu, and Prof. Zhou Yu."
+        highlights:
+          - "Co-developed Waypoint, moving CRIU full dumps to incremental dumps that record only modified memory pages per snapshot, halving branching latency and cutting storage by ~85%."
+          - "Analyzed failure modes in trajectory-only judges, extended the Terminus 2 agent harness with environment-branching verification, and designed the Probe-and-Resume framework for actor-critic systems."
+          - "Built a proactive web shopping multi-agent system that prepares user options in parallel branches of the live environment, improving user-interaction experience."
+          - "Built PostgreSQL tasks that inject database mutations during agent pauses to test agents' ability to handle concurrent changes in a shared environment."
+          - "Developing training infrastructure on Waypoint that tracks per-turn state changes to extract reward signals from environments, improving credit assignment for multi-agent teams."
+
+      - company: Columbia University
+        position: Teaching Assistant, Introduction to Databases
+        location: New York, NY
+        start_date: 2026-09
+        end_date: 2026-12
+        highlights:
+          - "Mentored 10 student project teams, meeting monthly to review database design and implementation progress."
+          - "Led recitation sessions, held weekly office hours, and graded assignments and exams."
+
+      - company: WealthRyse
+        position: Data Analyst Intern
+        location: Hong Kong
+        start_date: 2025-05
+        end_date: 2025-08
+        highlights:
+          - "Built Python data pipelines for updating pricing and financial reports of 13,000+ global equities for an AI portfolio system."
+
+      - company: Guotai Junan Securities
+        position: Quantitative Research Intern
+        location: Guangzhou, China
+        start_date: 2024-07
+        end_date: 2024-08
+        highlights:
+          - "Built liquidity-monitoring dashboards and backtested signals from trading flows and alternative data."
+
+    Awards:
+      - title: Bancroft Research Scholar
+        authors:
+          - Columbia University
+        date: 2026-09
+        awarder: Columbia University
+      - title: Distinguished Academic Performance Scholarship
+        authors:
+          - Columbia University
+        date: 2025-09
+        awarder: Columbia University
+      - title: Full Tuition Scholarship
+        authors:
+          - City University of Hong Kong
+        date: 2023-09
+        awarder: City University of Hong Kong
+      - title: Dean's List & GS Honor Society
+        authors:
+          - Columbia University & City University of Hong Kong
+        date: 2025-12
+        awarder: Columbia University & City University of Hong Kong
+
+    Skills:
+      - name: Programming
+        label: Programming
+        details: "Python, C/C++, Go, SQL"
+        keywords: "Python, C/C++, Go, SQL"
+      - name: Systems & RL
+        label: Systems & RL
+        details: "Linux, Docker/Podman, CRIU, PostgreSQL, Ray, vLLM, SkyRL, AWS, GCP"
+        keywords: "Linux, Docker/Podman, CRIU, PostgreSQL, Ray, vLLM, SkyRL, AWS, GCP"
+      - name: AI Coding Tools
+        label: AI Coding Tools
+        details: "Claude Code, Codex, Antigravity"
+        keywords: "Claude Code, Codex, Antigravity"
+
+    Languages:
+      - name: Mandarin & Cantonese
+        label: Mandarin & Cantonese
+        details: "Native"
+        summary: "Native"
+      - name: English
+        label: English
+        details: "Fluent"
+        summary: "Fluent"

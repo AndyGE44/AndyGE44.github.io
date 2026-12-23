@@ -1,0 +1,15 @@
+"ICLR 2027":
+  url: https://iclr.cc/
+  color: "#00369f"
+
+"NeurIPS 2026":
+  url: https://neurips.cc/
+  color: "#5b2c6f"
+
+"AgentEvalSci 2026":
+  url: https://openreview.net/forum?id=uyYPC9PO63
+  color: "#00796b"
+
+"Open Source":
+  url: https://github.com/Alex-XJK/waypoint
+  color: "#2e7d32"
