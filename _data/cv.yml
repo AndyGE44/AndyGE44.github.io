@@ -36,7 +36,7 @@ cv:
         score: "4.05 / 4.30"
         highlights:
           - "GPA: 4.05 / 4.30"
-          - "Full Tuition Scholarship | Dean's List"
+          - "CityUHK Scholarship | Dean's List"
 
     Interests:
       - name: Reliable Runtime Collaboration
@@ -201,12 +201,6 @@ cv:
         date: 2024-03
         awarder: Hong Kong SAR Government / City University of Hong Kong
         summary: "Awarded for the 2023–2024 academic year."
-      - title: Full Tuition Scholarship
-        authors:
-          - City University of Hong Kong
-        date: 2023-09
-        awarder: City University of Hong Kong
-        summary: "2023–2025 academic years."
 
     Skills:
       - name: Programming

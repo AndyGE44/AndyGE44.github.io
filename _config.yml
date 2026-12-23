@@ -219,6 +219,8 @@ exclude:
   - AGENTS.md
   - al-folio-upgrade-report.md
   - assets/img/3B3A5786.png
+  - assets/img/Weixin Image_*
+  - Weixin Image_*
   - bin/
   - CLAUDE.md
   - Dockerfile
