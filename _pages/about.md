@@ -9,9 +9,8 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>B.A. in Computer Science, Columbia University</p>
+    <p>B.A. in Computer Science, Columbia University<br>New York, NY</p>
     <p>B.Sc. in Computational Finance, CityU Hong Kong</p>
-    <p>New York, NY</p>
 
 selected_papers: true
 social: true
