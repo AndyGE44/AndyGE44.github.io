@@ -163,21 +163,49 @@ cv:
           - Columbia University
         date: 2026-09
         awarder: Columbia University
-      - title: Distinguished Academic Performance Scholarship
+        summary: "Fall 2026 Bancroft Research Scholars Program, School of General Studies."
+      - title: William Strong Scholarship Fund
+        authors:
+          - Columbia University
+        date: 2026-07
+        awarder: Columbia University
+        summary: "Named merit scholarship for the 2026–2027 academic year, School of General Studies."
+      - title: Dean's List & GS Honor Society
+        authors:
+          - Columbia University
+        date: 2026-07
+        awarder: Columbia University
+        summary: "Fall 2025 and Spring 2026 semesters."
+      - title: Distinguished New Student Scholarship
         authors:
           - Columbia University
         date: 2025-09
         awarder: Columbia University
+        summary: "Distinguished academic performance scholarship for the 2025–2026 academic year, School of General Studies."
+      - title: Dean's List
+        authors:
+          - City University of Hong Kong
+        date: 2025-05
+        awarder: City University of Hong Kong
+        summary: "Awarded across all 4 semesters (2023–2025)."
+      - title: CityUHK Scholarship
+        authors:
+          - City University of Hong Kong
+        date: 2024-09
+        awarder: City University of Hong Kong
+        summary: "Merit scholarship for the 2024–2025 academic year."
+      - title: "HKSAR Government Scholarship Fund — Reaching Out Award"
+        authors:
+          - Hong Kong SAR Government / City University of Hong Kong
+        date: 2024-03
+        awarder: Hong Kong SAR Government / City University of Hong Kong
+        summary: "Awarded for the 2023–2024 academic year."
       - title: Full Tuition Scholarship
         authors:
           - City University of Hong Kong
         date: 2023-09
         awarder: City University of Hong Kong
-      - title: Dean's List & GS Honor Society
-        authors:
-          - Columbia University & City University of Hong Kong
-        date: 2025-12
-        awarder: Columbia University & City University of Hong Kong
+        summary: "2023–2025 academic years."
 
     Skills:
       - name: Programming

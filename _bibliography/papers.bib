@@ -12,6 +12,7 @@
   html        = {https://openreview.net/forum?id=aRgTmYN5Pe},
   pdf         = {https://openreview.net/pdf?id=aRgTmYN5Pe},
   annotation  = {* Equal contribution},
+  preview     = {probe_and_resume.png},
   abstract    = {Test-time search can improve agent performance by exploring alternative actions and using a critic to select promising branches. We study this approach in terminal-based computer-use environments, which expose only a partial view of a large underlying state, and find that the Monte Carlo tree search (MCTS) configuration we evaluate does not significantly improve task success. We identify two sources of poor critic performance: the agent's observations omit environment state needed for evaluation, and intermediate states offer limited evidence of whether a trajectory will succeed. At intermediate states, critics rank continuations only modestly better than chance, and environment access improves this little. We study when to invoke a critic and what access to give it to evaluate a node. Our findings motivate a policy that invokes the critic only at nodes the agent believes are final, rather than during partial progress. Further, the policy gives the critic read, write, and execute access to a fork of the computer's current and initial state, allowing it to probe and perform potentially destructive actions to surface any hidden state the trajectory omits. We call the resulting design Probe-and-Resume: when the agent claims to be done, the critic probes a fork of its state, and a rejected agent resumes where it stopped. On Terminal-Bench 2.1, this raises success by 8.4 percentage points over MCTS with conventional critics, raising completion success from 63.4% to 72.4%, and approaches the success rate of the Codex CLI agent with the same underlying model at less than half its cost.},
   selected    = {true}
 }
@@ -27,6 +28,7 @@
   html        = {https://openreview.net/forum?id=EF3uDjMiF1},
   pdf         = {https://openreview.net/pdf?id=EF3uDjMiF1},
   annotation  = {* Equal contribution},
+  preview     = {careful.png},
   abstract    = {LLM-based database agents must do more than produce correct final SQL queries. They must handle concurrent state changes, comply with access-control and safety policies, preserve business and integrity rules, and execute efficiently. Existing text-to-SQL benchmarks leave many of these operational requirements untested. We introduce CAREFUL, a benchmark and executable evaluation environment organized around four CARE dimensions: Concurrency Control, Access Control & Safety Policies, Rules & Integrity, and Efficiency. A curated corpus of 590 practitioner articles, incident reports, standards, and source blocks grounds the risk taxonomy. A nine-person annotation team constructed 1,058 executable tasks on reproducible relational backbones, with task-specific data, policies, runtime conditions, and three stages of quality control. Each task evaluates the interaction trajectory using executable outcome checks and follow-up verification questions.},
   selected    = {true}
 }
@@ -42,6 +44,7 @@
   html        = {https://openreview.net/forum?id=uyYPC9PO63},
   pdf         = {https://openreview.net/pdf?id=uyYPC9PO63},
   annotation  = {* Equal contribution},
+  preview     = {evaluating_terminal.png},
   abstract    = {Benchmarks grade agents with verifiers written in advance, but when no verifier is available, an LLM critic must judge the agent's work. We ask what such a critic needs to grade terminal tasks, whose outcome depends on files, processes, and services that the agent's trajectory may not fully show. On all 89 tasks of Terminal-Bench 2.1, we vary when the critic judges, what environment access it has, and what reference it receives, and we compare its verdicts with the benchmark's verifier. All experiments run on Waypoint, a branchable execution environment. Judging unfinished work is hard: critics rank intermediate states only modestly better than chance, even with full access to the environment. Judging finished work goes better when the critic can run its own checks. A critic that may run any command, including tests, in a disposable fork of the final state checks every requirement and gives a verdict on 92% of states, raising final-state judgment accuracy from 36% to 74%. A fork of the initial state also improves accuracy because the critic can check requirements that refer to the original environment. Used as a final check before the agent submits, the critic raises pass@1 from 63.4% to 72.4%.},
   selected    = {true}
 }
@@ -54,6 +57,7 @@
   journal     = {Open-Source Project},
   year        = {2026},
   code        = {https://github.com/Alex-XJK/waypoint},
+  preview     = {waypoint.png},
   abstract    = {Waypoint provides branchable agent containers built directly on CRIU and OverlayFS. It checkpoints a running execution environment—including filesystems, process memory, and live terminal sessions—and forks it into many independent live copies for isolated parallel execution, with incremental memory snapshots and minimal file I/O overhead.},
   selected    = {true}
 }
